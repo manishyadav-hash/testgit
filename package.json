@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "start": "concurrently \"npm start --prefix backend\" \"npm start --prefix frontend\""
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongodb": "^7.0.0",
+    "pg": "^8.18.0",
+    "validator": "^13.15.26"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
